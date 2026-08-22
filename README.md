@@ -1,42 +1,61 @@
-# 100+ Python DSA
+# 100+ Python DSA — Practice & Curriculum
 
-A pattern-based collection of Python solutions for coding interview preparation.
+A pattern-based collection of Python data-structures-and-algorithms (DSA) problems
+designed for interview preparation and incremental learning.
 
-## Progress
+**Repository goals:** concise lessons, original implementations, and reproducible
+tests so learners can build skills from first principles.
 
-13 patterns
-100 problems
+**Quick Links**
+- Contribution guide: [CONTRIBUTING.md](CONTRIBUTING.md)
+- Agent & workspace rules: [AGENTS.md](AGENTS.md)
+- License: [LICENSE](LICENSE)
 
-| # | Pattern | Problems | Completed |
-|---|---|---:|---:|
-| 1 | Arrays & Hashing | 7 | 0/7 |
-| 2 | Two Pointers | 5 | 0/5 |
-| 3 | Sliding Window | 6 | 0/6 |
-| 4 | Stack | 6 | 0/6 |
-| 5 | Binary Search | 5 | 0/5 |
-| 6 | Linked List | 4 | 0/4 |
-| 7 | Trees | 7 | 0/7 |
-| 8 | Heap / Priority Queue | 5 | 0/5 |
-| 9 | Backtracking | 4 | 0/4 |
-| 10 | Tries | 4 | 0/4 |
-| 11 | Graphs | 4 | 0/4 |
-| 12 | Dynamic Programming - 1D | 5 | 0/5 |
-| 13 | Dynamic Programming - 2D | 4 | 0/4 |
+**Repository layout**
+- Top-level numbered folders contain problem sets grouped by pattern (for example,
+	`01_arrays_hashing/`).
+- Each problem file is a standalone Python script and may include a short header
+	with the lesson reference and complexity notes.
 
-## Rules for this repository
+How to run a solution
 
-1. Solve problems independently before checking solutions.
-2. Explain the approach in every Python file.
-3. Include time and space complexity.
-4. Include test cases.
-5. Prefer optimal solutions after understanding brute force.
-6. Keep code beginner-friendly and interview-ready.
-7. Update progress after completing each problem.
-8. Commit each solved problem separately.
+Windows / macOS / Linux (with Python 3.x installed):
 
-## Structure
+```bash
+python path/to/problem_file.py
+```
 
-- Pattern-based folders keep related problems together.
-- Each problem file has a clean starter template.
-- Solutions are intentionally not written yet.
-- The repository is designed for open-source practice and public sharing.
+Running tests (where a `tests/` folder exists):
+
+```bash
+python -m unittest discover -v
+```
+
+Per-PR validation (local checks used by maintainers):
+
+```bash
+# run repository audits used by CI
+python3 scripts/audit_lessons.py
+python3 scripts/audit_certifications.py
+
+# For a lesson folder:
+cd phases/NN-phase/MM-lesson/code
+python3 main.py && python3 -m unittest discover tests -v
+```
+
+Contribution guidelines
+
+- Follow the one-lesson-per-commit rule and the commit message format described
+	in `CONTRIBUTING.md`.
+- Add clear learning objectives to `docs/en.md` and include at least five unit
+	tests for runnable lesson code.
+- New lessons must include documentation, code, quiz.json, and tests as described
+	in `AGENTS.md`.
+
+Support & contact
+
+If you want help opening a PR, creating a lesson, or syncing with CI, open an
+issue or ask in the repository Discussions.
+
+Thank you for contributing — happy learning!
+
